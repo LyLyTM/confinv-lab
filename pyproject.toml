@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "confinv-lab"
+version = "0.1.0"
+description = "Toy simulation of avoiding repeated optimization in conformal inventory planning: Endpoint/Rank-first rollout reuse vs naive grid evaluation, certified GIS scoring with strict exclusion and equality reuse, unsafe-reuse counterexamples (arXiv:2612.25839)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["confinv_lab"]
